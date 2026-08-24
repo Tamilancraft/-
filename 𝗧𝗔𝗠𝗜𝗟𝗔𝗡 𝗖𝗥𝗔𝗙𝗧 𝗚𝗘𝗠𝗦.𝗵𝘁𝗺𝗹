@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAMILAN CRAFT | GEMS</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: white;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0,255,140,.18), transparent 28%),
+    radial-gradient(circle at 80% 10%, rgba(0,180,255,.18), transparent 25%),
+    linear-gradient(135deg, #06130d, #071b16, #03100b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: min(760px, 100%);
+  text-align: center;
+  padding: 42px 28px;
+  border: 1px solid rgba(85,255,178,.3);
+  border-radius: 28px;
+  background: rgba(5,20,14,.82);
+  box-shadow:
+    0 0 55px rgba(0,255,145,.12),
+    inset 0 0 30px rgba(0,255,145,.04);
+  backdrop-filter: blur(12px);
+}
+
+.gem {
+  font-size: 46px;
+  margin-bottom: 8px;
+  filter: drop-shadow(0 0 14px #00ff91);
+}
+
+h1 {
+  font-size: clamp(30px, 7vw, 58px);
+  letter-spacing: 2px;
+  color: #7dffbd;
+  text-shadow: 0 0 18px rgba(0,255,145,.55);
+}
+
+.subtitle {
+  margin: 10px 0 28px;
+  color: #b8dccc;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 20px 0 24px;
+}
+
+.box {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255,255,255,.045);
+  border: 1px solid rgba(255,255,255,.1);
+  text-align: left;
+}
+
+.label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #79dca9;
+}
+
+.value {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 7px 0 13px;
+  word-break: break-all;
+}
+
+button,
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #16d879, #00a85b);
+  color: #04120b;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: none;
+  transition: .2s;
+}
+
+button:hover,
+.link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,255,145,.22);
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.discord {
+  background: linear-gradient(135deg, #7289da, #5865f2);
+  color: white;
+}
+
+.youtube {
+  background: linear-gradient(135deg, #ff4b4b, #d90000);
+  color: white;
+}
+
+footer {
+  margin-top: 28px;
+  color: #779589;
+  font-size: 13px;
+}
+
+#toast {
+  position: fixed;
+  left: 50%;
+  bottom: 25px;
+  transform: translateX(-50%) translateY(20px);
+  background: #101b16;
+  border: 1px solid #25e887;
+  color: #dffff0;
+  padding: 12px 18px;
+  border-radius: 12px;
+  opacity: 0;
+  pointer-events: none;
+  transition: .25s;
+}
+
+#toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (max-width: 600px) {
+  .info,
+  .actions {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 32px 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+  <div class="gem">💎</div>
+
+  <h1>𝗧𝗔𝗠𝗜𝗟𝗔𝗡 𝗖𝗥𝗔𝗙𝗧 | 𝗚𝗘𝗠𝗦</h1>
+
+  <p class="subtitle">
+    Your Minecraft adventure starts here.
+  </p>
+
+  <section class="info">
+
+    <!-- IP -->
+    <div class="box">
+      <div class="label">Server IP</div>
+
+      <div class="value">
+        tamilancraft.mcsh.io
+      </div>
+
+      <button onclick="copyText('tamilancraft.mcsh.io', 'IP copied!')">
+        📋 Copy IP
+      </button>
+    </div>
+
+    <!-- PORT -->
+    <div class="box">
+      <div class="label">Bedrock Port</div>
+
+      <div class="value">
+        19132
+      </div>
+
+      <button onclick="copyText('19132', 'Port copied!')">
+        📋 Copy Port
+      </button>
+    </div>
+
+  </section>
+
+  <div class="actions">
+
+    <!-- Discord -->
+    <a
+      class="link discord"
+      href="https://discord.gg/MWEGbkz5k"
+      target="_blank"
+      rel="noopener"
+    >
+      💬 Join Discord
+    </a>
+
+    <!-- YouTube -->
+    <a
+      class="link youtube"
+      href="https://youtube.com/@mrmilkytamil?si=0QjUZZyjLGqUV8eX"
+      target="_blank"
+      rel="noopener"
+    >
+      ▶ Owner YouTube
+    </a>
+
+  </div>
+
+  <footer>
+    © 2026 TAMILAN CRAFT | GEMS • Minecraft Server
+  </footer>
+
+</main>
+
+<div id="toast"></div>
+
+<script>
+function copyText(text, message) {
+
+  navigator.clipboard.writeText(text).then(() => {
+
+    const toast = document.getElementById("toast");
+
+    toast.textContent = message;
+    toast.classList.add("show");
+
+    setTimeout(() => {
+      toast.classList.remove("show");
+    }, 1800);
+
+  }).catch(() => {
+
+    alert("Copy failed. Copy manually: " + text);
+
+  });
+}
+</script>
+
+</body>
+</html>
